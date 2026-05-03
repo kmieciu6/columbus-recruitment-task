@@ -1,0 +1,26 @@
+{
+  "name": "columbus_recruitment_task",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "generate:types": "json2ts -i schema/columbus-recruitment.schema.json -o src/types/products.d.ts"
+  },
+  "dependencies": {
+    "next": "16.2.4",
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.4",
+    "json-schema-to-typescript": "^15.0.4",
+    "typescript": "^6"
+  }
+}

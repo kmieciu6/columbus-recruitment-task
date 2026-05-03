@@ -1,0 +1,26 @@
+.product_list {
+    display: flex;
+    flex-direction: column;
+
+    h2 {
+        margin: 2rem 4rem;
+        font-size: 30px;
+
+        @media (max-width: 763px) {
+            font-size: 26px;
+            text-align: center;
+            margin: 2rem 0;
+        }
+    }
+}
+
+.products {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+
+    @media (max-width: 763px) {
+        justify-content: center;
+    }
+}
